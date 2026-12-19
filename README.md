@@ -42,6 +42,10 @@ Navegador jerárquico en árbol para **Tags anidados** en **Aseprite 1.3+**. Ide
 👉 **Únete aquí:** https://discord.gg/8zXN2X75T
 
 
+## Actualizaciones (`v1.0.0`)
+
+Para enterarte automáticamente cuando salga una nueva versión sin que el script ejecute comandos externos, haz clic en **`Watch` → `Custom` → marca `Releases`** en la parte superior de este repositorio.
+
 ## Autor y contacto
 
 - **X (Twitter):** [@GoblinDl](https://x.com/GoblinDl)
@@ -80,6 +84,10 @@ Hierarchical tree navigator for **nested Timeline Tags** in **Aseprite 1.3+**. B
 - **[paperdoll-browser](https://github.com/Pualpls/paperdoll-browser)** — Hierarchical outfit, hair & layer browser with live thumbnails and slot exclusivity for Aseprite 1.3+.
 - **[sheet-grid-editor](https://github.com/Pualpls/sheet-grid-editor)** — Pyxel Edit-style cropped tag-grid editor, interactive visual X/Y cropper with zoom, drawing/selection tools & real-time playback for Aseprite 1.3+.
 - **[8dir-turntable](https://github.com/Pualpls/8dir-turntable)** — 8-direction perspective comparator, pose turntable by frame index & auto-mirrored GIF preview/export for Aseprite 1.3+.
+
+## Updates (`v1.0.0`)
+
+To get notified automatically when a new version is released without the script running external commands, click **`Watch` → `Custom` → check `Releases`** at the top of this repository.
 
 ## Author & Contact
 
