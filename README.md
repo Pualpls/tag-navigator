@@ -48,6 +48,7 @@ Para enterarte automáticamente cuando salga una nueva versión sin que el scrip
 
 ## Autor y contacto
 
+- **Portafolio:** [GoblinDl Portfolio](https://pualpls.github.io/goblind/)
 - **X (Twitter):** [@GoblinDl](https://x.com/GoblinDl)
 - **Reportar errores o sugerencias:** Abre un Issue en este repositorio.
 
@@ -91,6 +92,7 @@ To get notified automatically when a new version is released without the script 
 
 ## Author & Contact
 
+- **Portfolio:** [GoblinDl Portfolio](https://pualpls.github.io/goblind/)
 - **X (Twitter):** [@GoblinDl](https://x.com/GoblinDl)
 - **Bug reports & feature requests:** Please open an Issue in this repository.
 
